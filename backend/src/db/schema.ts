@@ -37,7 +37,7 @@ export const userRelations = relations(users, ({ many }) => ({
 
 export const productRelations = relations(products, ({ one, many }) => ({
   // 'fields' = 이 테이블의 외래키 (products.userId), 'references' = 해당 테이블의 기본 키 (users.id)
-  users: one(users, { fields: [products.userId], references: [users.id] }),
+  user: one(users, { fields: [products.userId], references: [users.id] }),
   comments: many(comments),
 }));
 
