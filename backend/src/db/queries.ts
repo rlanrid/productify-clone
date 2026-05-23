@@ -58,7 +58,7 @@ export const getAllProducts = async () => {
   return db.query.products.findMany({
     with: { user: true },
     orderBy: (products, { desc }) => [desc(products.createdAt)]
-    // 대괄호 사용 이유: drizzle ORM은 1개의 컬럼에도 불구하고 배열로 반환하기 때문
+    // 대괄호 사용 이유: drizzle ORM은 1개의 컬럼이여도 배열로 반환하기 때문
   });
 };
 
