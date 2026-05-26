@@ -29,4 +29,4 @@ app.use("/api/users", userRoutes);
 app.use("/api/products", productRoutes);
 app.use("/api/comments", commentRoutes);
 
-app.listen(ENV.PORT, () => console.log("서버 동작 중 - PORT:3000", ENV.PORT));
+app.listen(ENV.PORT, () => console.log("서버 동작 중 - PORT:", ENV.PORT));
