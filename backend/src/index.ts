@@ -9,7 +9,7 @@ import commentRoutes from "./routes/commentRoutes"
 
 const app = express();
 
-app.use(cors({ origin: ENV.FRONTEND_URL }));
+app.use(cors({ origin: ENV.FRONTEND_URL, credentials: true }));
 app.use(clerkMiddleware());
 app.use(express.json()); // JSON 파싱
 app.use(express.urlencoded({ extended: true })); // 데이터 파싱
