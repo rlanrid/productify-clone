@@ -12,7 +12,7 @@ function HomePage() {
   if (error) {
     return (
       <div role="alert" className="alert alert-error">
-        <span>무언가 잘 못 되었습니다.</span>
+        <span>잘못된 접근입니다.</span>
       </div>
     );
   }
